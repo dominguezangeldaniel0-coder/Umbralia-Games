@@ -1,0 +1,15 @@
+UMBRALIA — paquete de aplicación web instalable
+
+Contenido:
+- index.html: juego completo
+- manifest.webmanifest: configuración de instalación
+- sw.js: caché para uso sin conexión después de la primera carga
+- icon.svg: icono
+
+INSTALACIÓN:
+1. Sube estos archivos a un hosting HTTPS (por ejemplo, GitHub Pages).
+2. Abre la dirección HTTPS desde Chrome en Android.
+3. Menú ⋮ > "Instalar aplicación" o "Añadir a pantalla de inicio".
+4. Abre Umbralia desde el icono. El progreso se guarda en el navegador del dispositivo.
+
+Importante: el proyecto no contiene un APK firmado. Para que una PWA pueda instalarse, debe abrirse desde un sitio HTTPS o localhost; no basta con abrir index.html directamente como archivo.

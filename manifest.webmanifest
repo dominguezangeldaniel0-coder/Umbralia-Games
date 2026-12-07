@@ -1,0 +1,18 @@
+{
+  "name": "Umbralia: Crónicas de la Compañía",
+  "short_name": "Umbralia",
+  "description": "Aventura original de fantasía oscura con campaña, experiencia y progreso guardado.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0b0d12",
+  "theme_color": "#0b0d12",
+  "orientation": "landscape",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
